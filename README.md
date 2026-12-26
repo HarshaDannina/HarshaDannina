@@ -1,38 +1,16 @@
-<h1 align="center">Hi 👋, I'm Harsha Dannina</h1>
-<h3 align="center">A passionate Java Dev & AI/ML Enthusiast from India.</h3>
+## SUMMARY
+Technology Lead with 6 years of experience in software development, backend engineering, and cloud-native platform development. Proven expertise in designing and building scalable distributed systems using Java, Spring Boot, Python, Microservices, Kubernetes, and OpenStack. Strong background in developing REST APIs, automation frameworks, SDKs, orchestration services, and cloud-native applications that improve platform reliability, operational efficiency, and deployment velocity. Experienced in architecting containerized solutions, implementing CI/CD pipelines, and delivering high-performance applications in complex enterprise environments. Adept at collaborating with cross-functional teams to translate business requirements into resilient, maintainable, and scalable software solutions.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=harshadannina&label=Profile%20views&color=0e75b6&style=flat" alt="harshadannina" /> </p>
-<img align="right" alt="Coding" width="400" src="logo3.png">
+## TECHNICAL PROJECTS
+[Open Source Contribution - NEPHIO - Linux Foundation](https://github.com/nephio-project/free5gc/pull/54)
 
-- 🌱 I’m currently learning **Competitive programming**
+Delivered enhancements to the Nephio free5GC ecosystem using Golang, upgrading core platform components to support the latest free5GC release and improve cloud-native 5G network function deployment capabilities.
 
-- 👨‍💻 View my portfolio at [harshadannina.com](harshadannina.com)
+## SKILLS
+* [x] AI Orchesteration
+* [x] Harness Engineering
+* [x] Platform Engineering
+* [x] Software Defined Networking
 
-- 📝 I regularly write articles on [https://medium.com/@harshadannina](https://medium.com/@harshadannina)
-
-- 📫 How to reach me **danninamanoj123@gmail.com**
-
-- ⚡ Fun fact **Give a man a code, you struggle him for a day, Teach a man how to code, you struggle him for his lifetime.**
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/harsha-manoj-dannina" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="harsha-manoj-dannina" height="30" width="40" /></a>
-<a href="https://instagram.com/harsha.dannina" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="harsha.dannina" height="30" width="40" /></a>
-<a href="https://medium.com/@harshadannina" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@harshadannina" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/harshamanoj27" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="harshamanoj27" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-original.svg" alt="django" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
-
-
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-- [Underrated Machine Learning Algorithms — APRIORI](https://towardsdatascience.com/underrated-machine-learning-algorithms-apriori-1b1d7a8b7bc?source=rss-f12ee352c68c------2)
-- [My Story: How I got an Internship in IoT and ML company](https://medium.com/@harshadannina/intern-story-e75b2eb37253?source=rss-f12ee352c68c------2)
-- [Perfect Hardware for IoT + ML](https://medium.com/@harshadannina/perfect-hardware-for-iot-ml-7744b63bb5fe?source=rss-f12ee352c68c------2)
-- [Statistical Arbitrage Model](https://medium.com/@harshadannina/statistical-arbitrage-model-256d1bc9b801?source=rss-f12ee352c68c------2)
-<!-- BLOG-POST-LIST:END -->
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=harshadannina&show_icons=true&hide_border=true&locale=en" alt="harshadannina" /></p>
+## Cerified
+* [x] Certified Kubernetes Application Developer - **CKAD**
